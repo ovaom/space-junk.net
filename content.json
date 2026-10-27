@@ -11,7 +11,8 @@
     "music": "music",
     "personal-work": "personal work",
     "ux-ui": "UX-UI",
-    "graphic-design": "graphic design"
+    "graphic-design": "graphic design",
+    "apps": "apps"
   },
   "about": {
     "title": "Muriel Colagrande",
@@ -62,7 +63,7 @@
         "branding",
         "music",
         "ux-ui"
-      ],
+      , "apps"],
       "thumb": "img/ovaom-sound-explorer/thumb.webp"
     },
     {
@@ -143,7 +144,7 @@
       "tags": [
         "music",
         "ux-ui"
-      ],
+      , "apps"],
       "thumb": "img/bribes/thumb.webp"
     },
     {
@@ -348,7 +349,7 @@
       "tags": [
         "music",
         "ux-ui"
-      ],
+      , "apps"],
       "thumb": "img/house/thumb.webp"
     },
     {
