@@ -3,13 +3,15 @@
 Usage : python3 build.py
 Aucune dépendance : seul Python 3 est nécessaire.
 """
-import json, re, shutil
+import hashlib, json, re, shutil
 from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "docs"
 DOMAIN = "www.space-junk.net"
+# change à chaque modification du CSS ou du JS, pour que les navigateurs ne gardent pas l'ancienne version
+VERSION = hashlib.md5(b"".join(f.read_bytes() for f in sorted((ROOT / "static").iterdir()))).hexdigest()[:8]
 
 data = json.loads((ROOT / "content.json").read_text())
 site = data["site"]
@@ -50,7 +52,7 @@ def page(title, body, desc=None, cls=""):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v={VERSION}">
 </head>
 <body class="{cls}">
 <header class="site-header wrap">
@@ -61,7 +63,7 @@ def page(title, body, desc=None, cls=""):
 {body}
 </main>
 <footer class="site-footer wrap">© {escape(site['author'])}</footer>
-<script src="/site.js" defer></script>
+<script src="/site.js?v={VERSION}" defer></script>
 </body>
 </html>
 """
@@ -101,6 +103,10 @@ def asset_html(a):
     if a["type"] == "youtube":
         return (f'<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{a["id"]}" '
                 f'allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="Vidéo"></iframe></div>')
+    if a["type"] == "video":
+        poster = f' poster="/{a["poster"]}"' if a.get("poster") else ""
+        return (f'<div class="video"><video src="/{a["src"]}"{poster} controls playsinline '
+                f'preload="metadata"></video></div>')
     if a["type"] == "text":
         return f'<div class="text">{a["html"]}</div>'
     raise ValueError(f"type d'élément inconnu : {a['type']}")

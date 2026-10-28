@@ -21,6 +21,81 @@
   },
   "projects": [
     {
+      "slug": "druw",
+      "title": "DRUW",
+      "archived": false,
+      "description": "<p><em>\"Ouvrez DRUW, jouez ou lancez le dé.\"</em><br><a target=\"_blank\" href=\"https://beatsurfing.com/fr/druw/\">DRUW</a> a été pensé pour celles et ceux qui veulent jouer leur musique.<br><br>DRUW est un instrument de performance live : un plugin qui s'ouvre dans le logiciel de musique (DAW) et une application compagnon gratuite qui transforme un téléphone ou une tablette en surface de jeu. Le terrain de jeu est prêt dès l'ouverture : on joue tout de suite, on charge un preset, ou on lance le dé pour obtenir une nouvelle disposition, de nouveaux instruments et de nouveaux sons.<br><br>En tant qu'UX designer, j'ai travaillé sur l'expérience de bout en bout : la prise en main immédiate, la connexion automatique entre l'ordinateur et le téléphone, et une surface de jeu que l'on peut déplacer, redimensionner et s'approprier en sculptant les samples. L'enjeu : faire oublier la souris, et rendre au geste sa place dans la musique sur ordinateur, avec une aide au jeu (quantification, swing) qui ne retire jamais la performance au musicien.</p><p>Plugin VST3 · AU · AAX pour macOS et Windows, app compagnon iOS et Android</p>",
+      "date": "2026",
+      "client": "Beatsurfing",
+      "role": "UX Design : Muriel Colagrande, Pierre Collard et l'équipe de Beatsurfing",
+      "url": "https://beatsurfing.com/fr/druw/",
+      "assets": [
+        {
+          "type": "image",
+          "src": "img/druw/01.webp",
+          "w": 1600,
+          "h": 925
+        },
+        {
+          "type": "image",
+          "src": "img/druw/02.webp",
+          "w": 1600,
+          "h": 735
+        },
+        {
+          "type": "image",
+          "src": "img/druw/03.webp",
+          "w": 1600,
+          "h": 739
+        },
+        {
+          "type": "video",
+          "src": "img/druw/druw-overview.mp4",
+          "poster": "img/druw/video-poster.webp"
+        }
+      ],
+      "tags": [
+        "music",
+        "ux-ui",
+        "apps"
+      ],
+      "thumb": "img/druw/thumb.webp"
+    },
+    {
+      "slug": "vrac",
+      "title": "VRAC / VRAC+",
+      "archived": false,
+      "description": "<p><em>\"Transformez n'importe quel son en batterie. Un son, des kits infinis.\"</em><br><a target=\"_blank\" href=\"https://beatsurfing.com/fr/audio-plugins/vrac/\">VRAC</a> est une boîte à rythmes basée sur des samples : on dépose n'importe quel son, on règle son point de départ, et on façonne chaque frappe en glissant d'un modèle de batterie à l'autre (kick, snare, hat, clap) sur un pad XY d'articulation.<br><a target=\"_blank\" href=\"https://beatsurfing.com/fr/audio-plugins/vrac-plus/\">VRAC+</a> en est la version complète : enregistrement depuis le DAW, découpage automatique du sample en slices, 16 pads à sculpter un par un (Warp, Impact, Instability, Tone Shift, EQ…), 8 sorties stéréo et une bibliothèque de sons créée avec le bruiteur Olivier Thys.<br><br>En tant qu'UX designer, le défi était de présenter de nombreuses fonctionnalités, liées à la technique de la production musicale, de manière attractive et intelligible. Dans une version gratuite simple, lisible en un coup d'œil, et une version avancée qui ajoute de la profondeur sans perdre cette lisibilité. Les presets passent librement de l'une à l'autre.</p><p>Plugins VST3 · AU · AAX pour macOS et Windows</p>",
+      "date": "2026",
+      "client": "Beatsurfing",
+      "role": "UX Design : Muriel Colagrande, Pierre Collard et l'équipe de Beatsurfing",
+      "url": "https://beatsurfing.com/fr/audio-plugins/vrac-plus/",
+      "assets": [
+        {
+          "type": "image",
+          "src": "img/vrac/01.webp",
+          "w": 1600,
+          "h": 1171
+        },
+        {
+          "type": "image",
+          "src": "img/vrac/02.webp",
+          "w": 1600,
+          "h": 1436
+        },
+        {
+          "type": "youtube",
+          "id": "ynRCz_9pnFk"
+        }
+      ],
+      "tags": [
+        "music",
+        "ux-ui",
+        "apps"
+      ],
+      "thumb": "img/vrac/thumb.webp"
+    },
+    {
       "slug": "ovaom-sound-explorer",
       "title": "OVAOM - Sound Explorer",
       "archived": false,
@@ -62,8 +137,9 @@
       "tags": [
         "branding",
         "music",
-        "ux-ui"
-      , "apps"],
+        "ux-ui",
+        "apps"
+      ],
       "thumb": "img/ovaom-sound-explorer/thumb.webp"
     },
     {
@@ -143,8 +219,9 @@
       ],
       "tags": [
         "music",
-        "ux-ui"
-      , "apps"],
+        "ux-ui",
+        "apps"
+      ],
       "thumb": "img/bribes/thumb.webp"
     },
     {
@@ -348,8 +425,9 @@
       ],
       "tags": [
         "music",
-        "ux-ui"
-      , "apps"],
+        "ux-ui",
+        "apps"
+      ],
       "thumb": "img/house/thumb.webp"
     },
     {
