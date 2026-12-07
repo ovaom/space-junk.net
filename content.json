@@ -419,6 +419,7 @@
         {
           "type": "image",
           "src": "img/house/06.webp",
+          "hidden": true,
           "w": 1400,
           "h": 1280
         }

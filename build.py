@@ -132,7 +132,7 @@ def project_page(p, siblings):
     i = siblings.index(p)
     prev_p, next_p = siblings[i - 1], siblings[(i + 1) % len(siblings)]
     body = f"""<article class="project wrap">
-  <div class="assets">{''.join(asset_html(a) for a in p['assets'])}</div>
+  <div class="assets">{''.join(asset_html(a) for a in p['assets'] if not a.get('hidden'))}</div>
   <aside class="info">
     <h1>{escape(p['title'])}</h1>
     <div class="description">{p.get('description', '')}</div>

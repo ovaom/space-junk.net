@@ -46,6 +46,7 @@ Portfolio de Muriel Colagrande, en HTML statique, publié sur GitHub Pages.
 
 Options d'un projet : `"archived": true` le range dans la page Archives,
 `"hidden": true` le retire du site sans le supprimer.
+Sur une image (dans `assets`), `"hidden": true` la cache sans la supprimer.
 L'ordre des projets dans `content.json` est l'ordre d'affichage.
 
 ## Contact
